@@ -1,0 +1,14 @@
+{
+  "name": "artifact-provenance-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "verify:fixtures": "node bin/verify.js --layout fixtures/valid/oci --evidence fixtures/valid/evidence.json --policy fixtures/policy.json",
+    "fixtures:regenerate": "node scripts/generate-fixtures.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
