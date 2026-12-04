@@ -1,0 +1,25 @@
+{
+  "expected_image": "registry.example.test/portfolio/demo:1.0.0",
+  "expected_digest": "sha256:793a57cec5ee88d1c38575cefc16cc65ae89457c508bc2359621099b2caf5021",
+  "subject_name": "registry.example.test/portfolio/demo:1.0.0",
+  "predicate_type": "https://slsa.dev/provenance/v1",
+  "build_type": "https://example.test/buildtypes/reproducible-container/v1",
+  "source_uri": "https://github.com/example/demo",
+  "builder_id": "https://ci.example.test/builders/production",
+  "trusted_keys": {
+    "fixture-image-signer": {
+      "algorithm": "ed25519",
+      "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbHqpNK3sJL2/yONlPtkho1MUC9F3iaEvo6r9Pq45aAo=\n-----END PUBLIC KEY-----\n",
+      "roles": [
+        "image-signing"
+      ]
+    },
+    "fixture-provenance-signer": {
+      "algorithm": "ed25519",
+      "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbHqpNK3sJL2/yONlPtkho1MUC9F3iaEvo6r9Pq45aAo=\n-----END PUBLIC KEY-----\n",
+      "roles": [
+        "attestation-signing"
+      ]
+    }
+  }
+}

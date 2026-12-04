@@ -1,0 +1,21 @@
+{
+  "image_signatures": [
+    {
+      "keyid": "fixture-image-signer",
+      "payload": "eyJjcml0aWNhbCI6eyJpZGVudGl0eSI6eyJkb2NrZXItcmVmZXJlbmNlIjoicmVnaXN0cnkuZXhhbXBsZS50ZXN0L3BvcnRmb2xpby9kZW1vOjEuMC4wIn0sImltYWdlIjp7ImRvY2tlci1tYW5pZmVzdC1kaWdlc3QiOiJzaGEyNTY6NzkzYTU3Y2VjNWVlODhkMWMzODU3NWNlZmMxNmNjNjVhZTg5NDU3YzUwOGJjMjM1OTYyMTA5OWIyY2FmNTAyMSJ9LCJ0eXBlIjoiY29zaWduIGNvbnRhaW5lciBpbWFnZSBzaWduYXR1cmUifX0=",
+      "signature": "oPfG6giLDWSPgTyNmrblv5z1dZjyuh7b+avm3Y0vQFALGr62iZ1AiQZ+KJ6QCd/p27Ir7BJBg8wEO7n3sAm1Bw=="
+    }
+  ],
+  "attestations": [
+    {
+      "payloadType": "application/vnd.in-toto+json",
+      "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoicmVnaXN0cnkuZXhhbXBsZS50ZXN0L3BvcnRmb2xpby9kZW1vOjEuMC4wIiwiZGlnZXN0Ijp7InNoYTI1NiI6Ijc5M2E1N2NlYzVlZTg4ZDFjMzg1NzVjZWZjMTZjYzY1YWU4OTQ1N2M1MDhiYzIzNTk2MjEwOTliMmNhZjUwMjEifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2V4YW1wbGUudGVzdC9idWlsZHR5cGVzL3JlcHJvZHVjaWJsZS1jb250YWluZXIvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsic291cmNlIjp7InVyaSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9hdHRhY2tlci9kZW1vIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W119LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2NpLmV4YW1wbGUudGVzdC9idWlsZGVycy9wcm9kdWN0aW9uIn19fX0=",
+      "signatures": [
+        {
+          "keyid": "fixture-provenance-signer",
+          "sig": "5MFm88DDcQqRlD9U5YQPTxuyydgPOv1lah9QU7pVIJRXx0uHbu8OIxI+70PYLFpZ73Jo+5YjWxN7aZolwRV5Cg=="
+        }
+      ]
+    }
+  ]
+}
